@@ -32,9 +32,19 @@ export default async function handler(req, res) {
       primary_goals,
       current_crm,
       city,
+      plan,
       ad_account_id = '1532845147843203',
       pixel_id = '1684055349552829',
-      source = 'Pricing India Meta Ad'
+      source = 'Pricing India Meta Ad',
+      source_page = '/pricing-india',
+      ad_name = 'pricing-india-meta-ad',
+      landing_page = '',
+      utm_source = '',
+      utm_medium = '',
+      utm_campaign = '',
+      utm_content = '',
+      utm_term = '',
+      fbclid = ''
     } = body;
 
     if (!name || !phone) {
@@ -62,10 +72,13 @@ export default async function handler(req, res) {
       `5. Primary Goals: ${formattedGoals}`,
       `6. Current CRM/Automation: ${current_crm || 'None'}`,
       `Location / City: ${city || 'N/A'}`,
+      `Plan Interest: ${plan || 'N/A'}`,
       `Ad Account ID: ${ad_account_id}`,
       `Pixel ID: ${pixel_id}`,
+      `UTM: ${[utm_source, utm_medium, utm_campaign, utm_content, utm_term].filter(Boolean).join(' / ') || 'N/A'}`,
+      `fbclid: ${fbclid || 'N/A'}`,
       `Submitted: ${new Date().toISOString()}`,
-      `Page: /pricing-india`
+      `Page: ${source_page}`
     ].join('\n');
 
     const customFields = {
@@ -76,9 +89,17 @@ export default async function handler(req, res) {
       primary_goals: formattedGoals,
       current_crm: current_crm || '',
       city: city || '',
+      plan: plan || '',
       ad_account_id,
       pixel_id,
-      source_page: '/pricing-india',
+      source_page,
+      landing_page: landing_page || '',
+      utm_source: utm_source || '',
+      utm_medium: utm_medium || '',
+      utm_campaign: utm_campaign || '',
+      utm_content: utm_content || '',
+      utm_term: utm_term || '',
+      fbclid: fbclid || '',
       submitted_at: new Date().toISOString()
     };
 
@@ -162,7 +183,7 @@ export default async function handler(req, res) {
             email: email || null,
             budget: marketing_spend || null,
             source,
-            ad_name: 'pricing-india-meta-ad',
+            ad_name,
             pipeline_stage: 'New Lead',
             status: 'New Lead',
             calling_enabled: true,
@@ -200,9 +221,9 @@ export default async function handler(req, res) {
           body: JSON.stringify({
             lead_id: leadId,
             action_type: existingLead ? 'REOPENED' : 'CREATED',
-            performed_by: 'Pricing India Meta Ads Qualification Form',
+            performed_by: 'Meta Ads Qualification Form',
             actor_name: 'Meta Ads Funnel',
-            description: `Lead qualified via Pricing India Meta Ads:\n${notesSummary}`,
+            description: `Lead qualified via ${source} (${source_page}):\n${notesSummary}`,
             details: customFields,
             created_at: new Date().toISOString()
           })

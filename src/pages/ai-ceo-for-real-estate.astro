@@ -1,0 +1,3247 @@
+---
+import '../styles/global.css';
+
+/* ------------------------------------------------------------------
+   Meta Ads landing page — /ai-ceo-for-real-estate
+   Single conversion goal: qualification form → /api/qualification-lead
+   ------------------------------------------------------------------ */
+
+// Set to digits with country code (e.g. '919876543210') to switch on
+// every WhatsApp CTA on this page. Left empty, WhatsApp CTAs hide themselves.
+const WHATSAPP_NUMBER = '';
+const SUPPORT_EMAIL = 'support@nobogent.com';
+
+const whatsappHref = WHATSAPP_NUMBER
+  ? `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(
+      'Hi Nobogent — I want a demo of the AI CEO for my real estate business.'
+    )}`
+  : '';
+
+const clients = [
+  'Blue Square Infra',
+  'Alpine Nest Homes',
+  'Raj Abhijna Developers',
+  'GNR Homes',
+  'HomCom Realtors',
+  'Realty Nation',
+];
+
+const pipelineStages = [
+  'New Lead',
+  'Contacted',
+  'Requirement Taken',
+  'Site Visit Planned',
+  'Site Visit Done',
+  'Revisit Done',
+  'Negotiation',
+  'Token Paid',
+];
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/png" href="/logo-transparent.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="generator" content={Astro.generator} />
+
+    <title>AI CEO for Real Estate in India | Nobogent — Ads, Calls &amp; Follow-Up Run For You</title>
+    <meta
+      name="description"
+      content="Hire an AI CEO for your real estate business. It runs your Meta ads, makes the creatives, calls every new lead in 30 seconds and follows up on WhatsApp until the site visit — then reports to you every morning. From ₹9,999/month + GST."
+    />
+    <meta
+      name="keywords"
+      content="ai ceo for real estate, real estate ai agent india, ai calling real estate india, whatsapp automation real estate, meta ads real estate india, real estate crm india, ai sales team real estate, nobogent"
+    />
+    <link rel="canonical" href="https://nobogent.com/ai-ceo-for-real-estate" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+
+    <!-- Fonts (non-blocking) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.cdnfonts.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link href="https://fonts.cdnfonts.com/css/geist-mono" rel="stylesheet" />
+
+    <!-- Open Graph / Meta Ads preview -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://nobogent.com/ai-ceo-for-real-estate" />
+    <meta
+      property="og:title"
+      content="Your business doesn't need more effort. It needs an AI CEO."
+    />
+    <meta
+      property="og:description"
+      content="Ads, calls, follow-up, creatives and CRM — run for you every day, reported to you every morning. Built for Indian real estate developers, brokerages and agencies. From ₹9,999/month + GST."
+    />
+    <meta property="og:image" content="https://nobogent.com/ai-ceo-landing/ceo-dashboard.webp" />
+    <meta property="og:image:width" content="1120" />
+    <meta property="og:image:height" content="648" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Your business doesn't need more effort. It needs an AI CEO."
+    />
+    <meta
+      name="twitter:description"
+      content="Nobogent is an AI CEO for real estate. Ads, AI calls, WhatsApp follow-up and CRM — run for you every day. From ₹9,999/month + GST."
+    />
+    <meta name="twitter:image" content="https://nobogent.com/ai-ceo-landing/ceo-dashboard.webp" />
+
+    <!-- Meta Pixel (queued instantly, script loaded off the critical path) -->
+    <script is:inline>
+      !function(f,b,e,v,n,t,s)
+      {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+      n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+      if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+      n.queue=[];
+      function loadFbq(){
+        if(window._fbqScriptLoaded)return;
+        window._fbqScriptLoaded=true;
+        t=b.createElement(e);t.async=!0;t.src=v;
+        s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s);
+      }
+      if('requestIdleCallback' in window){
+        requestIdleCallback(function(){setTimeout(loadFbq, 800);});
+      }else{
+        window.addEventListener('load', function(){setTimeout(loadFbq, 800);});
+      }
+      ['scroll','touchstart','click'].forEach(function(ev){
+        window.addEventListener(ev, loadFbq, {once:true, passive:true});
+      });
+      }(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq('init', '1684055349552829');
+      fbq('track', 'PageView');
+    </script>
+    <noscript>
+      <img
+        height="1"
+        width="1"
+        style="display:none"
+        alt=""
+        src="https://www.facebook.com/tr?id=1684055349552829&ev=PageView&noscript=1"
+      />
+    </noscript>
+
+    <!-- Structured data: product + FAQ -->
+    <script type="application/ld+json" is:inline>
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Product",
+            "name": "Nobogent AI CEO for Real Estate",
+            "image": "https://nobogent.com/ai-ceo-landing/ceo-dashboard.webp",
+            "description": "An AI CEO for Indian real estate businesses. Runs Meta ads, generates creatives, calls every lead in 30 seconds, follows up on WhatsApp, maintains the CRM and reports to the owner every morning.",
+            "brand": { "@type": "Brand", "name": "Nobogent" },
+            "offers": {
+              "@type": "Offer",
+              "price": "9999",
+              "priceCurrency": "INR",
+              "availability": "https://schema.org/InStock",
+              "url": "https://nobogent.com/ai-ceo-for-real-estate"
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is this really an AI CEO or just another chatbot?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It is a system that does the work, not a chat window. It plans and runs your Meta campaigns, produces the creatives, dials every new lead, runs WhatsApp follow-ups, keeps the CRM current and sends you one plain-language report every morning. Anything that spends money or messages a customer waits for your approval."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Will the AI calling sound robotic? Does it speak Hindi and Punjabi?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Callers speak nine Indian languages — Hinglish by default, plus Hindi, Punjabi, Tamil, Telugu, Kannada, Marathi, Gujarati and Bengali — in a natural conversational voice. Every call is recorded and transcribed, and the agent tags the lead hot or warm with written notes so your team reads instead of re-dials."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Do I need to change my phone number, WhatsApp or Meta ad account?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Nobogent plugs into your existing Meta ad account, business phone lines and WhatsApp Business number, connected through Meta and WhatsApp embedded signup so nobody has to copy API tokens. You keep your number, your ad history and your data."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How much does it cost and is there a lock-in?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The Growth plan is ₹9,999 per month plus GST with a 5,000 credit allowance and no lock-in. A 7-day trial at ₹999 plus GST (1,000 credits) and an annual plan at ₹99,999 plus GST are also available. Advertising spend is paid directly to Meta, not to Nobogent."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+
+    <style is:inline>
+      /* ============================================================
+         Local design layer — builds on global.css tokens
+         ============================================================ */
+      .ceo-page {
+        --ink: var(--color-ink);
+        --body: var(--color-body);
+        --mute: var(--color-mute);
+        --line: var(--color-hairline);
+        --line-strong: #d4d4d4;
+        --blue: #0070f3;
+        --blue-deep: #0761d1;
+        --green: #0a8a5f;
+        --amber: #b45309;
+        --red: #d92d20;
+        --soft: var(--color-canvas-soft);
+        --soft-2: var(--color-canvas-soft-2);
+        --dark: #0b0b0d;
+        --radius: 14px;
+        --shadow-card: 0 1px 2px rgba(16, 24, 40, 0.04), 0 12px 32px rgba(16, 24, 40, 0.06);
+        --shadow-float: 0 24px 60px rgba(16, 24, 40, 0.12);
+      }
+
+      .ceo-page section {
+        position: relative;
+      }
+
+      .ceo-wrap {
+        width: 100%;
+        max-width: 1180px;
+        margin: 0 auto;
+        padding: 0 20px;
+      }
+
+      /* ---------- announcement bar ---------- */
+      .ceo-announce {
+        background: var(--dark);
+        color: #fff;
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        text-align: center;
+        padding: 9px 16px;
+        line-height: 1.5;
+      }
+      .ceo-announce strong {
+        color: #7cc4ff;
+        font-weight: 600;
+      }
+
+      /* ---------- header ---------- */
+      .ceo-header {
+        position: sticky;
+        top: 0;
+        z-index: 60;
+        background: rgba(255, 255, 255, 0.86);
+        backdrop-filter: blur(14px) saturate(180%);
+        -webkit-backdrop-filter: blur(14px) saturate(180%);
+        border-bottom: 1px solid var(--line);
+      }
+      .ceo-header-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        height: 62px;
+      }
+      .ceo-header-inner img {
+        height: 44px;
+        width: auto;
+        display: block;
+      }
+      .ceo-nav {
+        display: flex;
+        align-items: center;
+        gap: 22px;
+        font-size: 13.5px;
+        color: var(--body);
+      }
+      .ceo-nav a:hover {
+        color: var(--ink);
+      }
+      .ceo-header-cta {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+      }
+
+      /* ---------- buttons ---------- */
+      .ceo-btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        min-height: 46px;
+        padding: 0 22px;
+        border-radius: 999px;
+        font-size: 14.5px;
+        font-weight: 600;
+        letter-spacing: -0.01em;
+        border: 1px solid transparent;
+        cursor: pointer;
+        transition: transform 0.16s ease, box-shadow 0.16s ease, background-color 0.16s ease,
+          border-color 0.16s ease, color 0.16s ease;
+        text-align: center;
+        white-space: nowrap;
+      }
+      .ceo-btn-primary {
+        background: var(--blue);
+        color: #fff;
+        box-shadow: 0 6px 18px rgba(0, 112, 243, 0.28);
+      }
+      .ceo-btn-primary:hover {
+        background: var(--blue-deep);
+        transform: translateY(-1px);
+        box-shadow: 0 10px 24px rgba(0, 112, 243, 0.34);
+      }
+      .ceo-btn-ghost {
+        background: #fff;
+        color: var(--ink);
+        border-color: var(--line-strong);
+      }
+      .ceo-btn-ghost:hover {
+        border-color: var(--ink);
+        transform: translateY(-1px);
+      }
+      .ceo-btn-light {
+        background: #fff;
+        color: var(--ink);
+      }
+      .ceo-btn-light:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+      }
+      .ceo-btn-sm {
+        min-height: 38px;
+        padding: 0 16px;
+        font-size: 13px;
+      }
+      .ceo-btn:focus-visible,
+      .ceo-chip:focus-visible,
+      .ceo-page a:focus-visible,
+      .ceo-page summary:focus-visible,
+      .ceo-input:focus-visible {
+        outline: 2px solid var(--blue);
+        outline-offset: 2px;
+      }
+
+      /* ---------- hero ---------- */
+      .ceo-hero {
+        padding: 44px 0 34px;
+        overflow: hidden;
+      }
+      .ceo-hero::before {
+        content: '';
+        position: absolute;
+        inset: -220px -10% auto -10%;
+        height: 760px;
+        background: var(--gradient-mesh);
+        filter: blur(90px);
+        opacity: 0.65;
+        z-index: -2;
+        pointer-events: none;
+      }
+      .ceo-hero::after {
+        content: '';
+        position: absolute;
+        inset: 0 0 auto 0;
+        height: 560px;
+        background-image: linear-gradient(var(--line) 1px, transparent 1px),
+          linear-gradient(90deg, var(--line) 1px, transparent 1px);
+        background-size: 44px 44px;
+        mask-image: radial-gradient(ellipse at 50% 0%, #000 10%, transparent 72%);
+        -webkit-mask-image: radial-gradient(ellipse at 50% 0%, #000 10%, transparent 72%);
+        opacity: 0.5;
+        z-index: -1;
+        pointer-events: none;
+      }
+      .ceo-hero-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1.06fr) minmax(0, 0.94fr);
+        gap: 46px;
+        align-items: start;
+      }
+      .ceo-eyebrow {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 6px 12px 6px 10px;
+        border-radius: 999px;
+        background: rgba(255, 255, 255, 0.72);
+        border: 1px solid rgba(23, 23, 23, 0.09);
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10.5px;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: var(--ink);
+        margin-bottom: 20px;
+        backdrop-filter: blur(6px);
+      }
+      .ceo-dot {
+        width: 7px;
+        height: 7px;
+        border-radius: 50%;
+        background: #12b76a;
+        box-shadow: 0 0 0 3px rgba(18, 183, 106, 0.16);
+        flex: none;
+      }
+      .ceo-hero h1 {
+        font-size: clamp(2.05rem, 4.2vw, 3.3rem);
+        line-height: 1.05;
+        letter-spacing: -0.045em;
+        font-weight: 800;
+        color: var(--ink);
+        margin-bottom: 18px;
+        text-wrap: balance;
+      }
+      .ceo-hero h1 em {
+        font-style: normal;
+        background: linear-gradient(92deg, #0070f3 0%, #7928ca 52%, #ff0080 100%);
+        -webkit-background-clip: text;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        white-space: nowrap;
+      }
+      .ceo-hero-sub {
+        font-size: clamp(1rem, 1.5vw, 1.08rem);
+        line-height: 1.62;
+        color: var(--body);
+        max-width: 33em;
+        margin-bottom: 22px;
+      }
+      .ceo-hero-sub strong {
+        color: var(--ink);
+        font-weight: 600;
+      }
+      .ceo-hero-ticks {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 18px;
+        margin-bottom: 26px;
+        padding: 0;
+        list-style: none;
+        font-size: 13.5px;
+        color: var(--ink);
+        font-weight: 500;
+      }
+      .ceo-hero-ticks li {
+        display: inline-flex;
+        align-items: center;
+        gap: 7px;
+      }
+      .ceo-hero-ticks svg {
+        color: var(--green);
+        flex: none;
+      }
+      .ceo-hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+        margin-bottom: 14px;
+      }
+      .ceo-micro {
+        font-size: 12.5px;
+        color: var(--mute);
+        display: flex;
+        flex-wrap: wrap;
+        gap: 6px 14px;
+        align-items: center;
+      }
+      .ceo-micro span {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      /* ---------- form card ---------- */
+      .ceo-form-card {
+        background: #fff;
+        border: 1px solid rgba(23, 23, 23, 0.08);
+        border-radius: 18px;
+        box-shadow: var(--shadow-float);
+        padding: 24px 22px 22px;
+        position: relative;
+      }
+      .ceo-form-top {
+        display: flex;
+        align-items: flex-start;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 4px;
+      }
+      .ceo-form-title {
+        font-size: 17px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: var(--ink);
+        line-height: 1.3;
+      }
+      .ceo-form-kicker {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--blue);
+        margin-bottom: 6px;
+      }
+      .ceo-form-badge {
+        flex: none;
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 9.5px;
+        letter-spacing: 0.06em;
+        text-transform: uppercase;
+        color: var(--green);
+        background: rgba(18, 183, 106, 0.1);
+        border: 1px solid rgba(18, 183, 106, 0.22);
+        border-radius: 999px;
+        padding: 4px 9px;
+        white-space: nowrap;
+      }
+      .ceo-progress {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        margin: 14px 0 18px;
+      }
+      .ceo-progress-track {
+        flex: 1;
+        height: 4px;
+        border-radius: 999px;
+        background: var(--soft-2);
+        overflow: hidden;
+      }
+      .ceo-progress-fill {
+        height: 100%;
+        width: 50%;
+        background: linear-gradient(90deg, #0070f3, #7928ca);
+        border-radius: 999px;
+        transition: width 0.3s ease;
+      }
+      .ceo-progress-label {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10px;
+        letter-spacing: 0.05em;
+        color: var(--mute);
+        text-transform: uppercase;
+        white-space: nowrap;
+      }
+      .ceo-q {
+        font-size: 14px;
+        font-weight: 600;
+        color: var(--ink);
+        margin-bottom: 10px;
+        display: block;
+        line-height: 1.4;
+      }
+      .ceo-q-hint {
+        display: block;
+        margin-top: 2px;
+        font-weight: 400;
+        color: var(--mute);
+        font-size: 12px;
+      }
+      .ceo-chips {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        margin-bottom: 18px;
+      }
+      .ceo-chip {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        min-height: 44px;
+        padding: 8px 11px;
+        border: 1px solid var(--line);
+        border-radius: 10px;
+        background: var(--soft);
+        color: var(--body);
+        font-size: 13px;
+        font-weight: 500;
+        cursor: pointer;
+        transition: all 0.14s ease;
+        text-align: left;
+        line-height: 1.25;
+        font-family: inherit;
+      }
+      .ceo-chip:hover {
+        border-color: var(--line-strong);
+        background: var(--soft-2);
+      }
+      .ceo-chip .tick {
+        width: 15px;
+        height: 15px;
+        border-radius: 50%;
+        border: 1.5px solid #c9c9c9;
+        flex: none;
+        position: relative;
+      }
+      .ceo-chip[aria-pressed='true'] {
+        border-color: var(--ink);
+        background: var(--ink);
+        color: #fff;
+      }
+      .ceo-chip[aria-pressed='true'] .tick {
+        border-color: #fff;
+        background: #fff;
+      }
+      .ceo-chip[aria-pressed='true'] .tick::after {
+        content: '';
+        position: absolute;
+        inset: 3px;
+        border-radius: 50%;
+        background: var(--ink);
+      }
+      .ceo-field {
+        margin-bottom: 12px;
+      }
+      .ceo-field label {
+        display: block;
+        font-size: 11px;
+        font-weight: 600;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--ink);
+        margin-bottom: 5px;
+      }
+      .ceo-input {
+        width: 100%;
+        height: 46px;
+        padding: 0 13px;
+        border: 1px solid var(--line);
+        border-radius: 9px;
+        font-family: inherit;
+        font-size: 15px;
+        color: var(--ink);
+        background: #fff;
+        transition: border-color 0.15s ease, box-shadow 0.15s ease;
+      }
+      .ceo-input::placeholder {
+        color: #9a9a9a;
+      }
+      .ceo-input:focus {
+        outline: none;
+        border-color: var(--blue);
+        box-shadow: 0 0 0 3px rgba(0, 112, 243, 0.14);
+      }
+      .ceo-input.error {
+        border-color: var(--red);
+        box-shadow: 0 0 0 3px rgba(217, 45, 32, 0.12);
+      }
+      .ceo-submit {
+        width: 100%;
+        margin-top: 6px;
+      }
+      .ceo-form-foot {
+        margin-top: 12px;
+        font-size: 11.5px;
+        line-height: 1.5;
+        color: var(--mute);
+        display: flex;
+        gap: 7px;
+        align-items: flex-start;
+      }
+      .ceo-err {
+        display: none;
+        font-size: 12px;
+        color: var(--red);
+        margin-top: 8px;
+        font-weight: 500;
+      }
+      .ceo-err.show {
+        display: block;
+      }
+      .ceo-step[hidden] {
+        display: none;
+      }
+      .ceo-success {
+        text-align: center;
+        padding: 6px 2px 2px;
+      }
+      .ceo-success-icon {
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        background: rgba(18, 183, 106, 0.12);
+        color: var(--green);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0 auto 14px;
+      }
+      .ceo-success h3 {
+        font-size: 19px;
+        margin-bottom: 8px;
+        letter-spacing: -0.02em;
+      }
+      .ceo-success p {
+        font-size: 13.5px;
+        line-height: 1.6;
+        color: var(--body);
+        margin-bottom: 14px;
+      }
+      .ceo-success-steps {
+        text-align: left;
+        list-style: none;
+        padding: 14px;
+        border-radius: 10px;
+        background: var(--soft);
+        border: 1px solid var(--line);
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+        font-size: 12.5px;
+        color: var(--body);
+        margin-bottom: 14px;
+      }
+      .ceo-success-steps li {
+        display: flex;
+        gap: 9px;
+        align-items: flex-start;
+      }
+      .ceo-success-steps b {
+        color: var(--ink);
+        font-weight: 600;
+      }
+
+      /* ---------- trust strip ---------- */
+      .ceo-trust {
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+        background: rgba(255, 255, 255, 0.7);
+        padding: 20px 0;
+        margin-top: 46px;
+      }
+      .ceo-trust-label {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        color: var(--mute);
+        text-align: center;
+        margin-bottom: 14px;
+      }
+      .ceo-trust-row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 28px;
+        align-items: center;
+      }
+      .ceo-trust-row span {
+        font-size: 13.5px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+        color: #3f3f46;
+        opacity: 0.82;
+      }
+      .ceo-trust-note {
+        text-align: center;
+        font-size: 12px;
+        color: var(--mute);
+        margin-top: 14px;
+      }
+      .ceo-trust-note b {
+        color: var(--ink);
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-weight: 600;
+      }
+
+      /* ---------- generic section chrome ---------- */
+      .ceo-section {
+        padding: 76px 0;
+      }
+      .ceo-section.soft {
+        background: var(--soft);
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+      }
+      .ceo-kicker {
+        display: inline-block;
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10.5px;
+        letter-spacing: 0.1em;
+        text-transform: uppercase;
+        padding: 5px 11px;
+        border-radius: 999px;
+        margin-bottom: 16px;
+      }
+      .ceo-kicker.blue {
+        color: var(--blue-deep);
+        background: var(--color-link-bg-soft);
+        border: 1px solid rgba(0, 112, 243, 0.16);
+      }
+      .ceo-kicker.red {
+        color: #b42318;
+        background: #fef3f2;
+        border: 1px solid rgba(180, 35, 24, 0.14);
+      }
+      .ceo-kicker.violet {
+        color: var(--color-violet-deep);
+        background: var(--color-violet-soft);
+        border: 1px solid rgba(121, 40, 202, 0.16);
+      }
+      .ceo-kicker.cyan {
+        color: #0d7a68;
+        background: #d6fff7;
+        border: 1px solid rgba(13, 122, 104, 0.18);
+      }
+      .ceo-h2 {
+        font-size: clamp(1.6rem, 3vw, 2.4rem);
+        line-height: 1.12;
+        letter-spacing: -0.035em;
+        font-weight: 800;
+        color: var(--ink);
+        margin-bottom: 14px;
+        text-wrap: balance;
+      }
+      .ceo-lede {
+        font-size: 15.5px;
+        line-height: 1.65;
+        color: var(--body);
+        max-width: 46em;
+      }
+      .ceo-lede strong {
+        color: var(--ink);
+        font-weight: 600;
+      }
+      .ceo-head-center {
+        text-align: center;
+        max-width: 780px;
+        margin: 0 auto 44px;
+      }
+      .ceo-head-center .ceo-lede {
+        margin: 0 auto;
+      }
+
+      /* ---------- night timeline ---------- */
+      .ceo-night {
+        background: var(--dark);
+        border-radius: 16px;
+        padding: 26px 24px;
+        color: #fff;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        box-shadow: var(--shadow-card);
+      }
+      .ceo-night-head {
+        display: flex;
+        align-items: center;
+        gap: 9px;
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10.5px;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.55);
+        margin-bottom: 18px;
+      }
+      .ceo-timeline {
+        list-style: none;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+      }
+      .ceo-timeline li {
+        display: grid;
+        grid-template-columns: 84px 1fr;
+        gap: 14px;
+        padding: 13px 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        align-items: baseline;
+      }
+      .ceo-timeline li:first-child {
+        border-top: none;
+        padding-top: 0;
+      }
+      .ceo-time {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 12px;
+        color: rgba(255, 255, 255, 0.5);
+        letter-spacing: 0.02em;
+      }
+      .ceo-timeline p {
+        font-size: 14px;
+        line-height: 1.5;
+        color: rgba(255, 255, 255, 0.9);
+      }
+      .ceo-timeline li.bad p,
+      .ceo-timeline li.bad .ceo-time {
+        color: #ff9a8f;
+      }
+      .ceo-timeline li.good p,
+      .ceo-timeline li.good .ceo-time {
+        color: #7ce3b3;
+      }
+      .ceo-night-foot {
+        margin-top: 16px;
+        padding-top: 16px;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        font-size: 12.5px;
+        color: rgba(255, 255, 255, 0.55);
+      }
+
+      /* ---------- pain cards ---------- */
+      .ceo-pain-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        margin-top: 30px;
+      }
+      .ceo-pain {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 22px 20px;
+        border-top: 3px solid var(--red);
+        display: flex;
+        flex-direction: column;
+      }
+      .ceo-pain p {
+        flex: 1;
+      }
+      .ceo-pain h3 {
+        font-size: 15.5px;
+        letter-spacing: -0.02em;
+        margin-bottom: 8px;
+      }
+      .ceo-pain p {
+        font-size: 13.5px;
+        line-height: 1.6;
+        color: var(--body);
+      }
+      .ceo-claim {
+        display: block;
+        margin-top: 12px;
+        padding-top: 12px;
+        border-top: 1px dashed var(--line);
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 11.5px;
+        color: var(--ink);
+        letter-spacing: 0.01em;
+      }
+
+      /* ---------- rupee math ---------- */
+      .ceo-math {
+        margin-top: 26px;
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 22px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px;
+        align-items: center;
+      }
+      .ceo-math-num {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 21px;
+        font-weight: 700;
+        color: var(--ink);
+        letter-spacing: -0.02em;
+        display: block;
+        margin-bottom: 4px;
+        text-align: center;
+      }
+      .ceo-math-item.loss .ceo-math-num {
+        color: var(--red);
+      }
+      .ceo-math-label {
+        font-size: 11.5px;
+        line-height: 1.45;
+        color: var(--mute);
+        display: block;
+        text-align: center;
+      }
+      .ceo-math-source {
+        grid-column: 1 / -1;
+        border-top: 1px solid var(--line);
+        padding-top: 12px;
+        font-size: 11px;
+        color: var(--mute);
+        text-align: center;
+      }
+
+      /* ---------- capability grid ---------- */
+      .ceo-caps {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+      .ceo-cap {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 22px 20px;
+        display: flex;
+        flex-direction: column;
+        transition: border-color 0.18s ease, box-shadow 0.18s ease, transform 0.18s ease;
+      }
+      .ceo-cap:hover {
+        border-color: var(--line-strong);
+        box-shadow: var(--shadow-card);
+        transform: translateY(-2px);
+      }
+      .ceo-cap-icon {
+        width: 38px;
+        height: 38px;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 14px;
+        background: var(--soft-2);
+        color: var(--ink);
+      }
+      .ceo-cap-icon.blue {
+        background: rgba(0, 112, 243, 0.1);
+        color: var(--blue);
+      }
+      .ceo-cap-icon.violet {
+        background: rgba(121, 40, 202, 0.1);
+        color: var(--color-violet);
+      }
+      .ceo-cap-icon.cyan {
+        background: rgba(41, 188, 155, 0.14);
+        color: #0d7a68;
+      }
+      .ceo-cap-icon.amber {
+        background: rgba(245, 166, 35, 0.16);
+        color: var(--amber);
+      }
+      .ceo-cap-icon.red {
+        background: rgba(238, 0, 0, 0.09);
+        color: var(--red);
+      }
+      .ceo-cap h3 {
+        font-size: 15px;
+        letter-spacing: -0.02em;
+        margin-bottom: 7px;
+      }
+      .ceo-cap p {
+        font-size: 13.5px;
+        line-height: 1.6;
+        color: var(--body);
+        flex: 1;
+      }
+      .ceo-cap-tag {
+        margin-top: 14px;
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--mute);
+        border-top: 1px solid var(--line);
+        padding-top: 10px;
+      }
+
+      /* ---------- India-ready band ---------- */
+      .ceo-india {
+        margin-top: 18px;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: #fff;
+        padding: 20px 22px;
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 18px;
+      }
+      .ceo-india-item b {
+        display: block;
+        font-size: 13px;
+        color: var(--ink);
+        margin-bottom: 4px;
+        letter-spacing: -0.01em;
+      }
+      .ceo-india-item span {
+        font-size: 12px;
+        line-height: 1.5;
+        color: var(--mute);
+      }
+
+      /* ---------- pipeline stages ---------- */
+      .ceo-stages {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+        padding: 0;
+        list-style: none;
+        margin-top: 16px;
+      }
+      .ceo-stages li {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10.5px;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--ink);
+        background: var(--soft);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 5px 10px;
+      }
+      .ceo-stages li:last-child {
+        background: rgba(18, 183, 106, 0.1);
+        border-color: rgba(18, 183, 106, 0.25);
+        color: var(--green);
+      }
+
+      /* ---------- screenshot frame ---------- */
+      .ceo-shot {
+        border-radius: 14px;
+        overflow: hidden;
+        border: 1px solid rgba(23, 23, 23, 0.1);
+        background: #fff;
+        box-shadow: 0 24px 60px rgba(9, 9, 11, 0.16);
+      }
+      .ceo-shot-bar {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        padding: 9px 12px;
+        background: var(--soft);
+        border-bottom: 1px solid var(--line);
+      }
+      .ceo-shot-bar i {
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #dcdcdc;
+        display: block;
+      }
+      .ceo-shot-bar span {
+        margin-left: 8px;
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10px;
+        letter-spacing: 0.04em;
+        color: var(--mute);
+        text-transform: uppercase;
+      }
+      .ceo-shot img {
+        display: block;
+        width: 100%;
+        height: auto;
+      }
+      .ceo-shot-caption {
+        font-size: 11.5px;
+        color: var(--mute);
+        margin-top: 10px;
+        line-height: 1.5;
+      }
+
+      /* ---------- CEO band ---------- */
+      .ceo-dark-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+        gap: 44px;
+        align-items: center;
+      }
+      .ceo-qa {
+        list-style: none;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 14px;
+        margin: 24px 0 26px;
+      }
+      .ceo-qa li {
+        display: grid;
+        grid-template-columns: 22px 1fr;
+        gap: 12px;
+        align-items: start;
+      }
+      .ceo-qa .num {
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        background: rgba(0, 112, 243, 0.12);
+        color: var(--blue);
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10.5px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 1px;
+      }
+      .ceo-qa b {
+        display: block;
+        font-size: 14.5px;
+        font-weight: 600;
+        color: var(--ink);
+        margin-bottom: 3px;
+        letter-spacing: -0.01em;
+      }
+      .ceo-qa p {
+        font-size: 13px;
+        line-height: 1.55;
+        color: var(--body);
+      }
+      .ceo-guardrail {
+        display: flex;
+        gap: 12px;
+        padding: 15px 16px;
+        border-radius: 12px;
+        background: rgba(0, 112, 243, 0.05);
+        border: 1px solid rgba(0, 112, 243, 0.18);
+        font-size: 13px;
+        line-height: 1.55;
+        color: var(--body);
+      }
+      .ceo-guardrail svg {
+        flex: none;
+        color: var(--blue);
+        margin-top: 1px;
+      }
+      .ceo-guardrail b {
+        color: var(--ink);
+      }
+
+      /* ---------- chat mock ---------- */
+      .ceo-chat {
+        margin-top: 26px;
+        border-radius: 12px;
+        border: 1px solid var(--line);
+        background: #fff;
+        overflow: hidden;
+        max-width: 760px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .ceo-chat-head {
+        display: flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 14px;
+        border-bottom: 1px solid var(--line);
+        background: var(--soft);
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10px;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        color: var(--mute);
+      }
+      .ceo-chat-body {
+        padding: 16px 14px;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+      }
+      .ceo-bubble {
+        max-width: 88%;
+        padding: 10px 13px;
+        border-radius: 12px;
+        font-size: 13px;
+        line-height: 1.5;
+      }
+      .ceo-bubble.you {
+        align-self: flex-end;
+        background: var(--blue);
+        color: #fff;
+        border-bottom-right-radius: 4px;
+      }
+      .ceo-bubble.ceo {
+        align-self: flex-start;
+        background: var(--soft-2);
+        color: var(--ink);
+        border-bottom-left-radius: 4px;
+      }
+      .ceo-bubble.ceo .confirm {
+        display: block;
+        margin-top: 8px;
+        padding-top: 8px;
+        border-top: 1px solid rgba(0, 0, 0, 0.08);
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10.5px;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: var(--green);
+      }
+
+      /* ---------- stats ---------- */
+      .ceo-stats {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 14px;
+        margin-bottom: 34px;
+      }
+      .ceo-stat {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 20px 18px;
+      }
+      .ceo-stat-num {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 26px;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        color: var(--ink);
+        display: block;
+        line-height: 1.1;
+        margin-bottom: 6px;
+      }
+      .ceo-stat-label {
+        font-size: 12px;
+        line-height: 1.45;
+        color: var(--body);
+        display: block;
+      }
+      .ceo-shot-strip {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+      .ceo-footnote {
+        font-size: 11.5px;
+        color: var(--mute);
+        line-height: 1.55;
+        margin-top: 24px;
+        max-width: 70em;
+      }
+
+      /* ---------- listen / creatives ---------- */
+      .ceo-media-grid {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+        gap: 30px;
+        align-items: start;
+      }
+      .ceo-listen {
+        background: #fff;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 22px;
+        box-shadow: var(--shadow-card);
+      }
+      .ceo-listen h3 {
+        font-size: 16px;
+        margin-bottom: 6px;
+      }
+      .ceo-listen p {
+        font-size: 13px;
+        line-height: 1.6;
+        color: var(--body);
+        margin-bottom: 14px;
+      }
+      .ceo-listen audio {
+        width: 100%;
+        margin-bottom: 14px;
+      }
+      .ceo-extract {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px;
+        padding: 0;
+        list-style: none;
+      }
+      .ceo-extract li {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10.5px;
+        letter-spacing: 0.05em;
+        text-transform: uppercase;
+        color: var(--green);
+        background: rgba(18, 183, 106, 0.1);
+        border: 1px solid rgba(18, 183, 106, 0.2);
+        border-radius: 999px;
+        padding: 5px 10px;
+      }
+      .ceo-creatives {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 12px;
+      }
+      .ceo-creatives figure {
+        border-radius: 10px;
+        overflow: hidden;
+        border: 1px solid var(--line);
+        background: #fff;
+        margin: 0;
+      }
+      .ceo-creatives img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+
+      /* ---------- comparison ---------- */
+      .ceo-compare {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+        align-items: stretch;
+      }
+      .ceo-compare-card {
+        border-radius: var(--radius);
+        padding: 24px 22px;
+        border: 1px solid var(--line);
+        background: #fff;
+      }
+      .ceo-compare-card.them {
+        background: var(--soft);
+      }
+      .ceo-compare-card.us {
+        background: var(--dark);
+        color: #fff;
+        border-color: var(--dark);
+        box-shadow: var(--shadow-float);
+      }
+      .ceo-compare-head {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10.5px;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: var(--mute);
+        margin-bottom: 14px;
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        align-items: center;
+      }
+      .ceo-compare-card.us .ceo-compare-head {
+        color: rgba(255, 255, 255, 0.55);
+      }
+      .ceo-line-items {
+        list-style: none;
+        padding: 0;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        margin-bottom: 16px;
+      }
+      .ceo-line-items li {
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        padding: 10px 0;
+        border-bottom: 1px dashed rgba(23, 23, 23, 0.1);
+        font-size: 13.5px;
+        color: var(--body);
+      }
+      .ceo-compare-card.us .ceo-line-items li {
+        border-bottom-color: rgba(255, 255, 255, 0.12);
+        color: rgba(255, 255, 255, 0.82);
+      }
+      .ceo-line-items li span:last-child {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 13px;
+        color: var(--ink);
+        white-space: nowrap;
+      }
+      .ceo-compare-card.us .ceo-line-items li span:last-child {
+        color: #7ce3b3;
+      }
+      .ceo-total {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-end;
+        gap: 12px;
+        padding-top: 6px;
+      }
+      .ceo-total-label {
+        font-size: 12px;
+        color: var(--mute);
+      }
+      .ceo-total-num {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 25px;
+        font-weight: 700;
+        letter-spacing: -0.03em;
+        color: var(--red);
+        line-height: 1.1;
+        white-space: nowrap;
+      }
+      .ceo-compare-card.us .ceo-total-num {
+        color: #fff;
+      }
+      .ceo-compare-card.us .ceo-total-label {
+        color: rgba(255, 255, 255, 0.6);
+      }
+      .ceo-total-sub {
+        font-size: 11.5px;
+        color: var(--mute);
+        margin-top: 4px;
+      }
+      .ceo-compare-card.us .ceo-total-sub {
+        color: rgba(255, 255, 255, 0.55);
+      }
+      .ceo-savings {
+        margin-top: 20px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        align-items: center;
+        justify-content: space-between;
+        border: 1px solid rgba(18, 183, 106, 0.28);
+        background: rgba(18, 183, 106, 0.07);
+        border-radius: 12px;
+        padding: 16px 18px;
+      }
+      .ceo-savings-text {
+        font-size: 13.5px;
+        color: var(--ink);
+        line-height: 1.5;
+      }
+      .ceo-savings-text b {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        color: var(--green);
+      }
+
+      /* ---------- steps ---------- */
+      .ceo-steps {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+      }
+      .ceo-step-card {
+        padding: 24px 22px;
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: #fff;
+      }
+      .ceo-step-num {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 11px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: var(--blue);
+        margin-bottom: 10px;
+        display: block;
+      }
+      .ceo-step-card h3 {
+        font-size: 15.5px;
+        letter-spacing: -0.02em;
+        margin-bottom: 8px;
+      }
+      .ceo-step-card p {
+        font-size: 13.5px;
+        line-height: 1.6;
+        color: var(--body);
+      }
+
+      /* ---------- pricing ---------- */
+      .ceo-plans {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        align-items: stretch;
+      }
+      .ceo-plan {
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        background: #fff;
+        padding: 24px 22px;
+        display: flex;
+        flex-direction: column;
+        position: relative;
+      }
+      .ceo-plan.featured {
+        border-color: rgba(0, 112, 243, 0.5);
+        box-shadow: 0 18px 44px rgba(0, 112, 243, 0.14);
+      }
+      .ceo-plan-flag {
+        position: absolute;
+        top: -11px;
+        left: 22px;
+        background: var(--blue);
+        color: #fff;
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 9.5px;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        padding: 4px 10px;
+        border-radius: 999px;
+      }
+      .ceo-plan-name {
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--ink);
+        margin-bottom: 8px;
+      }
+      .ceo-plan-price {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 30px;
+        font-weight: 700;
+        letter-spacing: -0.035em;
+        color: var(--ink);
+        line-height: 1.1;
+      }
+      .ceo-plan-price small {
+        font-size: 12px;
+        font-weight: 500;
+        color: var(--mute);
+        letter-spacing: 0;
+        font-family: inherit;
+      }
+      .ceo-plan-eff {
+        font-size: 11.5px;
+        color: var(--green);
+        font-weight: 600;
+        margin-top: 5px;
+      }
+      .ceo-plan ul {
+        list-style: none;
+        padding: 0;
+        margin: 16px 0 20px;
+        display: flex;
+        flex-direction: column;
+        gap: 9px;
+        flex: 1;
+      }
+      .ceo-plan li {
+        display: flex;
+        gap: 8px;
+        font-size: 13px;
+        line-height: 1.5;
+        color: var(--body);
+        align-items: flex-start;
+      }
+      .ceo-plan li svg {
+        flex: none;
+        color: var(--green);
+        margin-top: 2px;
+      }
+      .ceo-plans-note {
+        text-align: center;
+        font-size: 12px;
+        color: var(--mute);
+        margin-top: 18px;
+      }
+
+      /* ---------- faq ---------- */
+      .ceo-faq {
+        max-width: 860px;
+        margin: 0 auto;
+      }
+      .ceo-faq details {
+        border-bottom: 1px solid var(--line);
+        padding: 4px 0;
+      }
+      .ceo-faq details[open] {
+        padding-bottom: 12px;
+      }
+      .ceo-faq summary {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        padding: 16px 2px;
+        cursor: pointer;
+        font-size: 15px;
+        font-weight: 600;
+        letter-spacing: -0.015em;
+        color: var(--ink);
+        list-style: none;
+      }
+      .ceo-faq summary::-webkit-details-marker {
+        display: none;
+      }
+      .ceo-faq summary::after {
+        content: '+';
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 18px;
+        font-weight: 400;
+        color: var(--mute);
+        flex: none;
+      }
+      .ceo-faq details[open] summary::after {
+        content: '−';
+      }
+      .ceo-faq p {
+        font-size: 14px;
+        line-height: 1.68;
+        color: var(--body);
+        padding: 0 2px 4px;
+        max-width: 62em;
+      }
+
+      /* ---------- final CTA ---------- */
+      .ceo-final {
+        background: radial-gradient(120% 120% at 50% -20%, #1b1b21 0%, var(--dark) 55%);
+        color: #fff;
+        padding: 74px 0 80px;
+        text-align: center;
+        border-top: 1px solid rgba(255, 255, 255, 0.07);
+        position: relative;
+        overflow: hidden;
+      }
+      .ceo-final::before {
+        content: '';
+        position: absolute;
+        inset: auto -20% -60% -20%;
+        height: 420px;
+        background: var(--gradient-mesh);
+        filter: blur(90px);
+        opacity: 0.22;
+        pointer-events: none;
+      }
+      .ceo-final h2 {
+        font-size: clamp(1.7rem, 3.4vw, 2.6rem);
+        line-height: 1.1;
+        letter-spacing: -0.04em;
+        font-weight: 800;
+        color: #fff;
+        margin-bottom: 14px;
+        max-width: 22em;
+        margin-left: auto;
+        margin-right: auto;
+        text-wrap: balance;
+      }
+      .ceo-final p {
+        font-size: 15.5px;
+        line-height: 1.6;
+        color: rgba(255, 255, 255, 0.66);
+        max-width: 40em;
+        margin: 0 auto 26px;
+      }
+      .ceo-final-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        justify-content: center;
+        margin-bottom: 18px;
+      }
+      .ceo-final-micro {
+        font-family: 'Geist Mono', ui-monospace, monospace;
+        font-size: 10.5px;
+        letter-spacing: 0.07em;
+        text-transform: uppercase;
+        color: rgba(255, 255, 255, 0.45);
+      }
+
+      /* ---------- footer ---------- */
+      .ceo-footer {
+        background: #fff;
+        border-top: 1px solid var(--line);
+        padding: 40px 0 28px;
+        font-size: 12.5px;
+        color: var(--body);
+      }
+      .ceo-footer-grid {
+        display: flex;
+        justify-content: space-between;
+        gap: 28px;
+        flex-wrap: wrap;
+        margin-bottom: 26px;
+      }
+      .ceo-footer-grid img {
+        height: 40px;
+        width: auto;
+        margin-bottom: 10px;
+      }
+      .ceo-footer p {
+        max-width: 30em;
+        line-height: 1.6;
+        color: var(--mute);
+      }
+      .ceo-footer-links {
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+        font-weight: 500;
+      }
+      .ceo-footer-links a:hover {
+        color: var(--ink);
+      }
+      .ceo-footer-bottom {
+        border-top: 1px solid var(--line);
+        padding-top: 18px;
+        display: flex;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+        color: var(--mute);
+        font-size: 11.5px;
+      }
+
+      /* ---------- mobile sticky CTA ---------- */
+      .ceo-sticky {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 70;
+        display: none;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+        background: rgba(255, 255, 255, 0.94);
+        backdrop-filter: blur(14px) saturate(180%);
+        -webkit-backdrop-filter: blur(14px) saturate(180%);
+        border-top: 1px solid var(--line);
+        box-shadow: 0 -8px 24px rgba(16, 24, 40, 0.08);
+        transform: translateY(110%);
+        transition: transform 0.26s cubic-bezier(0.16, 1, 0.3, 1);
+      }
+      .ceo-sticky.show {
+        transform: translateY(0);
+      }
+      .ceo-sticky-text {
+        font-size: 11px;
+        line-height: 1.35;
+        color: var(--mute);
+        flex: 1;
+      }
+      .ceo-sticky-text b {
+        display: block;
+        font-size: 13px;
+        color: var(--ink);
+        font-weight: 700;
+        letter-spacing: -0.01em;
+      }
+      .ceo-sticky .ceo-btn {
+        min-height: 44px;
+        padding: 0 18px;
+        font-size: 14px;
+      }
+
+      /* ---------- responsive ---------- */
+      @media (max-width: 1024px) {
+        .ceo-hero-grid,
+        .ceo-dark-grid,
+        .ceo-media-grid {
+          grid-template-columns: 1fr;
+          gap: 30px;
+        }
+        .ceo-pain-grid,
+        .ceo-caps,
+        .ceo-steps,
+        .ceo-plans,
+        .ceo-shot-strip,
+        .ceo-india {
+          grid-template-columns: 1fr 1fr;
+        }
+        .ceo-stats,
+        .ceo-math {
+          grid-template-columns: 1fr 1fr;
+        }
+        .ceo-nav {
+          display: none;
+        }
+        .ceo-form-card {
+          max-width: 540px;
+          margin: 0 auto;
+          width: 100%;
+        }
+      }
+
+      @media (max-width: 720px) {
+        .ceo-section {
+          padding: 54px 0;
+        }
+        .ceo-hero {
+          padding: 26px 0 26px;
+        }
+        .ceo-hero-sub {
+          font-size: 15px;
+        }
+        .ceo-hero-ticks {
+          font-size: 12.5px;
+          gap: 7px 14px;
+        }
+        .ceo-hero-actions .ceo-btn {
+          width: 100%;
+        }
+        .ceo-pain-grid,
+        .ceo-caps,
+        .ceo-steps,
+        .ceo-plans,
+        .ceo-compare,
+        .ceo-shot-strip,
+        .ceo-india {
+          grid-template-columns: 1fr;
+        }
+        .ceo-creatives {
+          grid-template-columns: 1fr 1fr;
+        }
+        .ceo-stats,
+        .ceo-math {
+          grid-template-columns: 1fr;
+        }
+        .ceo-stats {
+          gap: 10px;
+        }
+        .ceo-math {
+          gap: 12px;
+          padding: 18px;
+        }
+        .ceo-math-num,
+        .ceo-math-label {
+          text-align: left;
+        }
+        .ceo-head-center {
+          margin-bottom: 30px;
+        }
+        .ceo-timeline li {
+          grid-template-columns: 70px 1fr;
+          gap: 10px;
+        }
+        .ceo-sticky {
+          display: flex;
+        }
+        .ceo-header-cta .ceo-btn {
+          min-height: 40px;
+          padding: 0 14px;
+          font-size: 13px;
+        }
+        body.ceo-has-sticky {
+          padding-bottom: 74px;
+        }
+        .ceo-final {
+          padding: 54px 0 60px;
+        }
+        .ceo-final-actions .ceo-btn {
+          width: 100%;
+        }
+        .ceo-total {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 6px;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .ceo-page * {
+          transition: none !important;
+          animation: none !important;
+        }
+        .ceo-sticky {
+          transform: none;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="ceo-page ceo-has-sticky">
+    <!-- Announcement -->
+    <div class="ceo-announce">
+      AI CEO launch offer <strong>· 7-day trial at ₹999 + GST · setup done for you in 48 hours</strong>
+    </div>
+
+    <!-- Header -->
+    <header class="ceo-header">
+      <div class="ceo-wrap ceo-header-inner">
+        <a href="/" aria-label="Nobogent home">
+          <img src="/ai-ceo-landing/nobogent-lockup.webp" alt="Nobogent" width="136" height="112" />
+        </a>
+        <nav class="ceo-nav" aria-label="Sections">
+          <a href="#problem">Why deals go cold</a>
+          <a href="#ai-ceo">What it does</a>
+          <a href="#proof">Proof</a>
+          <a href="#pricing">Pricing</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <div class="ceo-header-cta">
+          <a
+            class="ceo-btn ceo-btn-primary ceo-btn-sm js-open-form"
+            href="#book"
+            data-source="header_cta"
+            >Book my demo</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ================= HERO ================= -->
+      <section class="ceo-hero" id="book">
+        <div class="ceo-wrap ceo-hero-grid">
+          <div>
+            <span class="ceo-eyebrow">
+              <span class="ceo-dot"></span>
+              For real estate developers, brokerages &amp; agencies in India
+            </span>
+
+            <h1>
+              Your business doesn't need more effort. It needs an <em>AI CEO</em>.
+            </h1>
+
+            <p class="ceo-hero-sub">
+              Nobogent is an AI CEO for real estate. Every morning it plans your Meta ads,
+              makes the creatives, calls every new lead in <strong>30 seconds</strong>, follows
+              up on WhatsApp until the site visit — then reports back to you in <strong>plain numbers</strong>.
+              Ten departments. One login.
+            </p>
+
+            <ul class="ceo-hero-ticks">
+              <li>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                Live on Meta in 48 hours
+              </li>
+              <li>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                9 Indian languages
+              </li>
+              <li>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+                Nothing is spent without your yes
+              </li>
+            </ul>
+
+            <div class="ceo-hero-actions">
+              <a class="ceo-btn ceo-btn-primary js-open-form" href="#book" data-source="hero_primary">
+                Hire your AI CEO
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </a>
+              <a class="ceo-btn ceo-btn-ghost" href="#listen">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3" fill="currentColor" stroke="none" /></svg>
+                Hear a real AI call
+              </a>
+            </div>
+
+            <div class="ceo-micro">
+              <span>₹9,999/mo + GST · no lock-in</span>
+              <span>✓ Setup done by our team</span>
+              <span>✓ Your number, your ad account, your data</span>
+            </div>
+          </div>
+
+          <!-- Qualification form -->
+          <div class="ceo-form-card" id="form-card">
+            <div class="ceo-form-top">
+              <div>
+                <div class="ceo-form-kicker">Takes 40 seconds</div>
+                <div class="ceo-form-title">Get your AI CEO demo call</div>
+              </div>
+              <span class="ceo-form-badge">2 steps</span>
+            </div>
+
+            <div class="ceo-progress">
+              <div class="ceo-progress-track">
+                <div class="ceo-progress-fill" id="ceoProgressFill"></div>
+              </div>
+              <span class="ceo-progress-label" id="ceoProgressLabel">Step 1 of 2</span>
+            </div>
+
+            <!-- Step 1 -->
+            <div class="ceo-step" id="ceoStep1">
+              <span class="ceo-q">1. What kind of real estate business do you run?</span>
+              <div class="ceo-chips" data-group="business_type">
+                <button type="button" class="ceo-chip" aria-pressed="false" data-val="Real Estate Developer">
+                  <span class="tick"></span> Developer
+                </button>
+                <button type="button" class="ceo-chip" aria-pressed="false" data-val="Real Estate Brokerage">
+                  <span class="tick"></span> Brokerage
+                </button>
+                <button type="button" class="ceo-chip" aria-pressed="false" data-val="Real Estate Agency">
+                  <span class="tick"></span> Agency
+                </button>
+                <button type="button" class="ceo-chip" aria-pressed="false" data-val="Independent Broker">
+                  <span class="tick"></span> Independent broker
+                </button>
+              </div>
+
+              <span class="ceo-q"
+                >2. How much do you spend on marketing each month?
+                <span class="ceo-q-hint">Ad spend, agency fees, salaries — all in.</span></span
+              >
+              <div class="ceo-chips" data-group="marketing_spend">
+                <button type="button" class="ceo-chip" aria-pressed="false" data-val="₹0–25k">
+                  <span class="tick"></span> Under ₹25k
+                </button>
+                <button type="button" class="ceo-chip" aria-pressed="false" data-val="₹25k–50k">
+                  <span class="tick"></span> ₹25k – ₹50k
+                </button>
+                <button type="button" class="ceo-chip" aria-pressed="false" data-val="₹50k–1L">
+                  <span class="tick"></span> ₹50k – ₹1L
+                </button>
+                <button type="button" class="ceo-chip" aria-pressed="false" data-val="₹1L+">
+                  <span class="tick"></span> ₹1L+
+                </button>
+              </div>
+
+              <button type="button" class="ceo-btn ceo-btn-primary ceo-submit" id="ceoNext1">
+                Continue
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+              <div class="ceo-err" id="ceoErr1">Please pick both answers to continue.</div>
+              <div class="ceo-form-foot">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex:none;margin-top:2px"><rect x="3" y="11" width="18" height="11" rx="2" /><path d="M7 11V7a5 5 0 0 1 10 0v4" /></svg>
+                <span>No spam. We use this to size your setup, not to sell your data.</span>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="ceo-step" id="ceoStep2" hidden>
+              <span class="ceo-q">Last step — where should we call you?</span>
+              <div class="ceo-field">
+                <label for="ceoName">Your name</label>
+                <input class="ceo-input" id="ceoName" name="name" type="text" autocomplete="name" placeholder="e.g. Rahul Sharma" />
+              </div>
+              <div class="ceo-field">
+                <label for="ceoPhone">WhatsApp number</label>
+                <input class="ceo-input" id="ceoPhone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="+91 98765 43210" />
+              </div>
+              <div class="ceo-field">
+                <label for="ceoEmail">Work email <span style="color:var(--mute);font-weight:400;text-transform:none;letter-spacing:0">(optional)</span></label>
+                <input class="ceo-input" id="ceoEmail" name="email" type="email" inputmode="email" autocomplete="email" placeholder="rahul@yourrealty.com" />
+              </div>
+              <div class="ceo-field">
+                <label for="ceoCity">City / project location <span style="color:var(--mute);font-weight:400;text-transform:none;letter-spacing:0">(optional)</span></label>
+                <input class="ceo-input" id="ceoCity" name="city" type="text" autocomplete="address-level2" placeholder="e.g. Gurugram" />
+              </div>
+              <button type="button" class="ceo-btn ceo-btn-primary ceo-submit" id="ceoSubmit">
+                Book my AI CEO demo
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+              </button>
+              <button
+                type="button"
+                id="ceoBack2"
+                style="width:100%;background:none;border:none;color:var(--mute);font-size:12.5px;padding:10px 0 0;cursor:pointer;font-family:inherit"
+              >
+                ← Back
+              </button>
+              <div class="ceo-err" id="ceoErr2">Please enter your name and a valid 10-digit mobile number.</div>
+            </div>
+
+            <!-- Success -->
+            <div class="ceo-step ceo-success" id="ceoSuccess" hidden>
+              <div class="ceo-success-icon">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg>
+              </div>
+              <h3 id="ceoSuccessTitle">You're in.</h3>
+              <p>
+                A Nobogent real-estate strategist will call you on
+                <strong id="ceoSuccessPhone">your number</strong> within the next 15 minutes. Bring one
+                project and your ad account — we'll show you the AI CEO working on it live.
+              </p>
+              <ul class="ceo-success-steps">
+                <li><span>1.</span><span><b>15-minute call</b> — we look at your projects, city and ad spend.</span></li>
+                <li><span>2.</span><span><b>Setup in 48 hours</b> — ads, WhatsApp, calling lines and CRM wired in for you.</span></li>
+                <li><span>3.</span><span><b>Morning one</b> — your first AI CEO report lands.</span></li>
+              </ul>
+              {whatsappHref && (
+                <a class="ceo-btn ceo-btn-ghost" href={whatsappHref} target="_blank" rel="noopener">
+                  Message us on WhatsApp instead
+                </a>
+              )}
+            </div>
+
+            <noscript>
+              <p style="font-size:12.5px;color:#b42318;margin-top:12px">
+                Please enable JavaScript, or write to
+                <a href={`mailto:${SUPPORT_EMAIL}`} style="color:#0070f3">{SUPPORT_EMAIL}</a>.
+              </p>
+            </noscript>
+          </div>
+        </div>
+
+        <!-- Trust strip -->
+        <div class="ceo-trust">
+          <div class="ceo-wrap">
+            <p class="ceo-trust-label">Running Indian real estate pipelines every day</p>
+            <div class="ceo-trust-row">
+              {clients.map((c) => <span>{c}</span>)}
+            </div>
+            <p class="ceo-trust-note">
+              <b>16,419</b> leads managed in a single Nobogent pipeline ·
+              <b>₹44</b> average cost per lead on a live Meta account ·
+              <b>1,080</b> leads from ₹47,813 of spend
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROBLEM ================= -->
+      <section class="ceo-section soft" id="problem">
+        <div class="ceo-wrap">
+          <div class="ceo-dark-grid">
+            <div>
+              <span class="ceo-kicker red">Why deals go cold</span>
+              <h2 class="ceo-h2">You're not losing deals. You're losing follow-up.</h2>
+              <p class="ceo-lede">
+                Nobody in Indian real estate has a lead problem. Everybody has a
+                <strong>“the-lead-went-cold”</strong> problem. Your ad did its job. Then the
+                enquiry sat in an inbox until morning — and the buyer had already spoken to two
+                other builders.
+              </p>
+              <p class="ceo-lede" style="margin-top:14px">
+                Agencies sell you activity — reports, reach, impressions. <strong>You need
+                outcomes.</strong> A report is not a result.
+              </p>
+            </div>
+
+            <div class="ceo-night">
+              <div class="ceo-night-head">
+                <span class="ceo-dot" style="background:#ff6b5b;box-shadow:0 0 0 3px rgba(255,107,91,0.18)"></span>
+                What actually happens tonight
+              </div>
+              <ol class="ceo-timeline">
+                <li>
+                  <span class="ceo-time">9:40 PM</span>
+                  <p>A buyer fills your Meta form for a 3BHK in your project.</p>
+                </li>
+                <li class="bad">
+                  <span class="ceo-time">9:41 PM</span>
+                  <p>Nobody calls. Your telecallers went home at 7.</p>
+                </li>
+                <li class="bad">
+                  <span class="ceo-time">12:30 PM</span>
+                  <p>Next day. Your team finally dials — 15 hours late.</p>
+                </li>
+                <li class="bad">
+                  <span class="ceo-time">Too late</span>
+                  <p>The buyer has already visited two other builders.</p>
+                </li>
+                <li class="good">
+                  <span class="ceo-time">With Nobogent</span>
+                  <p>Lead captured, scored and queued the same minute. Dialled first thing at 9 AM — before your team logs in.</p>
+                </li>
+              </ol>
+              <p class="ceo-night-foot">
+                The one person who phoned you is your hottest lead. Always.
+              </p>
+            </div>
+          </div>
+
+          <div class="ceo-pain-grid">
+            <div class="ceo-pain">
+              <h3>The after-hours gap</h3>
+              <p>
+                Property enquiries land all evening and through the weekend — exactly when
+                nobody in your office is dialling. Interest decays by the hour, not by the day.
+              </p>
+              <span class="ceo-claim">Leads arrive till midnight. Your team doesn't.</span>
+            </div>
+            <div class="ceo-pain">
+              <h3>The second-call gap</h3>
+              <p>
+                A large share of leads never get a second call. Indian property deals need
+                dozens of touchpoints — most teams stop at three and call the database “dead”.
+              </p>
+              <span class="ceo-claim">Follow-up is the expensive part, not the click.</span>
+            </div>
+            <div class="ceo-pain">
+              <h3>The blind-spend gap</h3>
+              <p>
+                Nobody knows which advert produced the booking, so nobody knows which advert to
+                switch off. Budget keeps running on the creatives that bring nobody.
+              </p>
+              <span class="ceo-claim">You're paying for adverts that brought no one.</span>
+            </div>
+          </div>
+
+          <div class="ceo-math">
+            <div class="ceo-math-item">
+              <span class="ceo-math-num">₹35,000</span>
+              <span class="ceo-math-label">Monthly ad spend that is working</span>
+            </div>
+            <div class="ceo-math-item loss">
+              <span class="ceo-math-num">–40%</span>
+              <span class="ceo-math-label">Leads that never got a second call</span>
+            </div>
+            <div class="ceo-math-item loss">
+              <span class="ceo-math-num">8</span>
+              <span class="ceo-math-label">Site visits never booked</span>
+            </div>
+            <div class="ceo-math-item loss">
+              <span class="ceo-math-num">₹1,00,000</span>
+              <span class="ceo-math-label">Lost every month — ₹12,00,000 a year</span>
+            </div>
+            <p class="ceo-math-source">
+              The maths most owners never do. Illustrative example on ₹35,000 of monthly spend;
+              your numbers will differ by city, project and price band.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= WHAT IT DOES ================= -->
+      <section class="ceo-section" id="ai-ceo">
+        <div class="ceo-wrap">
+          <div class="ceo-head-center">
+            <span class="ceo-kicker blue">The AI CEO</span>
+            <h2 class="ceo-h2">Ten jobs you were doing yourself. One system does them now.</h2>
+            <p class="ceo-lede">
+              Not a chatbot. Not another dashboard to check. An AI CEO that runs your growth
+              department, asks before it spends, and reports back in plain language every
+              morning.
+            </p>
+          </div>
+
+          <div class="ceo-caps">
+            <article class="ceo-cap">
+              <div class="ceo-cap-icon blue">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z" /></svg>
+              </div>
+              <h3>Plans and runs your Meta ads</h3>
+              <p>
+                Builds audiences, launches campaigns, sets daily budgets and pauses the adverts
+                that bring nobody. You approve anything new before a rupee leaves your account.
+              </p>
+              <span class="ceo-cap-tag">Ads · Meta · Budget control</span>
+            </article>
+
+            <article class="ceo-cap">
+              <div class="ceo-cap-icon violet">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" /><circle cx="8.5" cy="8.5" r="1.5" /><polyline points="21 15 16 10 5 21" /></svg>
+              </div>
+              <h3>Designs the creatives itself</h3>
+              <p>
+                Fresh images and short captioned reels for every project — new launch, price
+                drop, festive offer — in your brand language. No editor, no voice artist, no
+                3-day turnaround.
+              </p>
+              <span class="ceo-cap-tag">Creation studio · Images · Reels</span>
+            </article>
+
+            <article class="ceo-cap">
+              <div class="ceo-cap-icon cyan">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>
+              </div>
+              <h3>Calls every lead in 30 seconds</h3>
+              <p>
+                Voice agents dial new enquiries the moment they land — Hinglish by default, plus
+                eight more Indian languages. They ask about budget, location and timeline, then tag
+                the lead hot or warm with notes your team can read.
+              </p>
+              <span class="ceo-cap-tag">AI calling · Recorded · Transcribed</span>
+            </article>
+
+            <article class="ceo-cap">
+              <div class="ceo-cap-icon amber">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" /></svg>
+              </div>
+              <h3>Follows up on WhatsApp until they visit</h3>
+              <p>
+                Brochure, floor plan, price sheet and location go out in seconds. Reminders before
+                the site visit, follow-ups after it, and cold databases revived — without anyone
+                dialling.
+              </p>
+              <span class="ceo-cap-tag">WhatsApp · Templates · Broadcasts</span>
+            </article>
+
+            <article class="ceo-cap">
+              <div class="ceo-cap-icon red">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18" /><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3" /></svg>
+              </div>
+              <h3>Keeps the CRM and teaches Meta</h3>
+              <p>
+                Every stage, note, recording and outcome is pushed back to Meta server-side. Meta
+                learns that a site visit is a “schedule” and a token payment is a “purchase” — so
+                the next rupee finds more buyers like the ones who closed.
+              </p>
+              <span class="ceo-cap-tag">CRM pipeline · CAPI · Lookalikes</span>
+            </article>
+
+            <article class="ceo-cap">
+              <div class="ceo-cap-icon">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18" /><path d="M5 8h14" /><path d="M7 8l-3 7h6z" /><path d="M17 8l-3 7h6z" /></svg>
+              </div>
+              <h3>Reports to you every morning</h3>
+              <p>
+                One short message: what happened yesterday, what it cost, what it fixed, and the
+                one or two things waiting on your decision. No jargon, no dashboards to decode.
+              </p>
+              <span class="ceo-cap-tag">Daily brief · WhatsApp + email</span>
+            </article>
+          </div>
+
+          <!-- India-ready strip -->
+          <div class="ceo-india">
+            <div class="ceo-india-item">
+              <b>RERA-aware scripts</b>
+              <span>Your project's RERA number is a fact the agent states on every call.</span>
+            </div>
+            <div class="ceo-india-item">
+              <b>9 Indian languages</b>
+              <span>Hinglish default, plus Hindi, Punjabi, Tamil, Telugu, Kannada, Marathi, Gujarati, Bengali.</span>
+            </div>
+            <div class="ceo-india-item">
+              <b>TRAI-safe calling</b>
+              <span>Outbound calls run 9 AM – 7 PM IST, with opt-out handled permanently.</span>
+            </div>
+            <div class="ceo-india-item">
+              <b>Real-estate pipeline</b>
+              <span>Site visits and revisits are stages, not “deals” in a generic CRM.</span>
+            </div>
+          </div>
+
+          <!-- CEO tab deep dive -->
+          <div style="margin-top:52px">
+            <div class="ceo-dark-grid">
+              <div>
+                <span class="ceo-kicker violet">Inside the CEO tab</span>
+                <h2 class="ceo-h2" style="font-size:clamp(1.4rem,2.4vw,1.9rem)">
+                  It answers three questions. Then it goes to work.
+                </h2>
+                <ul class="ceo-qa">
+                  <li>
+                    <span class="num">1</span>
+                    <div>
+                      <b>Is the engine on?</b>
+                      <p>Daily marketing run: switched on, last run, next run, credits spent against your cap.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="num">2</span>
+                    <div>
+                      <b>What did it do today?</b>
+                      <p>Campaigns launched, creatives shipped, leads called, messages sent — in numbers, not adjectives.</p>
+                    </div>
+                  </li>
+                  <li>
+                    <span class="num">3</span>
+                    <div>
+                      <b>Is anything waiting on me?</b>
+                      <p>A short “Needs you” list: the decision, the evidence, and what it recommends — with the cost.</p>
+                    </div>
+                  </li>
+                </ul>
+                <div class="ceo-guardrail">
+                  <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" /></svg>
+                  <span>
+                    <b>It never spends on its own.</b> Anything that costs money or messages a
+                    customer waits for your approval — one tap, and it executes.
+                  </span>
+                </div>
+              </div>
+
+              <div>
+                <div class="ceo-shot">
+                  <div class="ceo-shot-bar">
+                    <i></i><i></i><i></i>
+                    <span>app.nobogent.com / CEO</span>
+                  </div>
+                  <img
+                    src="/ai-ceo-landing/ceo-dashboard.webp"
+                    width="1120"
+                    height="648"
+                    alt="Nobogent AI CEO dashboard showing what happened yesterday, the daily marketing run status, and items that need the owner's approval"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <p class="ceo-shot-caption">
+                  The actual CEO tab: yesterday's findings, whether today's run started, and a
+                  short “Needs you” list.
+                </p>
+              </div>
+            </div>
+
+            <!-- Chat mock -->
+            <div class="ceo-chat">
+              <div class="ceo-chat-head">
+                <span class="ceo-dot"></span> Talk to the CEO — plain language, no menus
+              </div>
+              <div class="ceo-chat-body">
+                <div class="ceo-bubble you">
+                  Increase the Dwarka campaign budget by ₹500 a day — the leads are cheap there.
+                </div>
+                <div class="ceo-bubble ceo">
+                  Done. ₹500/day more from tomorrow. I'll flag it to you if cost per lead crosses
+                  ₹80, or if the extra budget stops producing enquiries.
+                  <span class="confirm">✓ Approved · estimated ₹15,000 extra spend this month</span>
+                </div>
+              </div>
+            </div>
+            <p class="ceo-shot-caption" style="text-align:center;max-width:640px;margin:12px auto 0">
+              Illustrative example of an instruction and the CEO's reply. Anything that spends
+              money is confirmed with you first.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PROOF ================= -->
+      <section class="ceo-section soft" id="proof">
+        <div class="ceo-wrap">
+          <div class="ceo-head-center">
+            <span class="ceo-kicker cyan">Running in production</span>
+            <h2 class="ceo-h2">This isn't a deck. It's running accounts.</h2>
+            <p class="ceo-lede">
+              Real pipelines, real ad accounts, real calls — the numbers below come from live
+              Nobogent accounts, not from a forecast.
+            </p>
+          </div>
+
+          <div class="ceo-stats">
+            <div class="ceo-stat">
+              <span class="ceo-stat-num">₹44</span>
+              <span class="ceo-stat-label">Average cost per lead on a live Meta account</span>
+            </div>
+            <div class="ceo-stat">
+              <span class="ceo-stat-num">1,080</span>
+              <span class="ceo-stat-label">Leads delivered from ₹47,813 of ad spend</span>
+            </div>
+            <div class="ceo-stat">
+              <span class="ceo-stat-num">16,419</span>
+              <span class="ceo-stat-label">Leads managed in one brokerage's pipeline</span>
+            </div>
+            <div class="ceo-stat">
+              <span class="ceo-stat-num">30 sec</span>
+              <span class="ceo-stat-label">First call on a new enquiry, inside calling hours</span>
+            </div>
+          </div>
+
+          <div class="ceo-shot-strip">
+            <div>
+              <div class="ceo-shot">
+                <div class="ceo-shot-bar"><i></i><i></i><i></i><span>AI Ads Manager</span></div>
+                <img
+                  src="/ai-ceo-landing/ads-manager.webp"
+                  width="1120"
+                  height="648"
+                  alt="Nobogent AI Ads Manager showing Meta account health, active campaigns, spend, 1080 leads and average cost per lead of 44 rupees"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <p class="ceo-shot-caption">Live spend, results and cost per lead — checked against Meta's own billing.</p>
+            </div>
+            <div>
+              <div class="ceo-shot">
+                <div class="ceo-shot-bar"><i></i><i></i><i></i><span>CRM pipeline</span></div>
+                <img
+                  src="/ai-ceo-landing/crm-pipeline.webp"
+                  width="1120"
+                  height="678"
+                  alt="Nobogent CRM pipeline showing 16,419 leads across fresh, ongoing and not-interested stages with hot and warm lead cards"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <p class="ceo-shot-caption">One pipeline: fresh, ongoing, not interested — with hot / warm tags on every card.</p>
+            </div>
+            <div>
+              <div class="ceo-shot">
+                <div class="ceo-shot-bar"><i></i><i></i><i></i><span>Sales analytics</span></div>
+                <img
+                  src="/ai-ceo-landing/analytics.webp"
+                  width="1120"
+                  height="648"
+                  alt="Nobogent sales analytics dashboard showing total leads, re-opened leads, follow-ups due and pipeline stage distribution"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <p class="ceo-shot-caption">Follow-ups due, re-opened leads, duplicates — the leaks, named and counted.</p>
+            </div>
+          </div>
+
+          <ul class="ceo-stages" aria-label="Real estate pipeline stages">
+            {pipelineStages.map((s) => <li>{s}</li>)}
+          </ul>
+
+          <p class="ceo-footnote">
+            Figures are taken from live Nobogent customer accounts in India and are shown as
+            examples, not as a promise of results. Your cost per lead depends on your city,
+            project, price band and creative. A typical funnel on 100 leads looks roughly like:
+            12 ad interactions → 42 conversations → 12 site visits → 8 attended → 2 bookings.
+            Outbound AI calls follow TRAI norms and run 9 AM – 7 PM IST; outside those hours
+            WhatsApp carries the conversation and the first call goes out at 9 AM.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= LISTEN / CREATIVES ================= -->
+      <section class="ceo-section" id="listen">
+        <div class="ceo-wrap">
+          <div class="ceo-head-center">
+            <span class="ceo-kicker blue">See it and hear it</span>
+            <h2 class="ceo-h2">Judge the voice yourself. Then judge the creatives.</h2>
+            <p class="ceo-lede">
+              The hardest part to believe is that an AI can hold a property conversation. So
+              don't take our word for it — listen to a real qualification call.
+            </p>
+          </div>
+
+          <div class="ceo-media-grid">
+            <div class="ceo-listen">
+              <h3>Listen: a real AI qualification call</h3>
+              <p>
+                A Nobogent voice agent speaking to a real property enquiry — the way your leads
+                will be spoken to, in the language they actually speak.
+              </p>
+              <audio controls preload="none" src="/ai-ceo-landing/ai-call-sample.mp3">
+                Your browser does not support audio playback.
+                <a href="/ai-ceo-landing/ai-call-sample.mp3">Download the call recording</a>.
+              </audio>
+              <p style="font-size:11.5px;color:var(--mute);margin-bottom:10px">
+                What every call comes back with:
+              </p>
+              <ul class="ceo-extract">
+                <li>✓ Budget</li>
+                <li>✓ Location</li>
+                <li>✓ Timeline</li>
+                <li>✓ Site visit</li>
+                <li>✓ Hot / Warm</li>
+                <li>✓ Written notes</li>
+              </ul>
+            </div>
+
+            <div>
+              <p style="font-size:13px;color:var(--body);margin-bottom:12px;line-height:1.6">
+                Creatives the system produced for live projects — new launch announcements, RERA
+                milestones, festive offers. Made, captioned and scheduled without a design team.
+              </p>
+              <div class="ceo-creatives">
+                <figure>
+                  <img src="/ai-ceo-landing/creative-1.webp" width="460" height="576" alt="AI-generated launch creative for a RERA-approved township in Dera Bassi" loading="lazy" decoding="async" />
+                </figure>
+                <figure>
+                  <img src="/ai-ceo-landing/creative-2.webp" width="460" height="614" alt="AI-generated real estate advert creative" loading="lazy" decoding="async" />
+                </figure>
+                <figure>
+                  <img src="/ai-ceo-landing/creative-3.webp" width="460" height="614" alt="AI-generated real estate advert creative" loading="lazy" decoding="async" />
+                </figure>
+                <figure>
+                  <img src="/ai-ceo-landing/creative-4.webp" width="460" height="614" alt="AI-generated real estate advert creative" loading="lazy" decoding="async" />
+                </figure>
+              </div>
+              <p class="ceo-shot-caption">
+                Creatives produced for live Indian real estate projects. Your brand, your
+                projects, your offers.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= COMPARISON ================= -->
+      <section class="ceo-section soft">
+        <div class="ceo-wrap">
+          <div class="ceo-head-center">
+            <span class="ceo-kicker red">The honest maths</span>
+            <h2 class="ceo-h2">You're already paying for all of this. Separately.</h2>
+            <p class="ceo-lede">
+              Agencies, telecallers, an editor, a WhatsApp tool, CRM seats, a website — every
+              line below sits on someone's invoice today. Nobogent replaces the stack with one
+              bill.
+            </p>
+          </div>
+
+          <div class="ceo-compare">
+            <div class="ceo-compare-card them">
+              <div class="ceo-compare-head">
+                <span>The way most owners run it</span>
+                <span>Monthly</span>
+              </div>
+              <ul class="ceo-line-items">
+                <li><span>Digital agency retainer (ads + creative)</span><span>₹25,000</span></li>
+                <li><span>Telecalling team (2 seats)</span><span>₹16,000</span></li>
+                <li><span>Video editor / reels</span><span>₹10,000</span></li>
+                <li><span>WhatsApp automation tool</span><span>₹3,500</span></li>
+                <li><span>CRM seats</span><span>₹5,000</span></li>
+                <li><span>Website, forms &amp; hosting</span><span>₹5,000</span></li>
+                <li><span>Separate calling / dialler tool</span><span>₹3,500</span></li>
+              </ul>
+              <div class="ceo-total">
+                <div>
+                  <div class="ceo-total-label">Total, every month</div>
+                  <div class="ceo-total-sub">₹8,16,000 a year — with six people to manage</div>
+                </div>
+                <div class="ceo-total-num">₹68,000</div>
+              </div>
+            </div>
+
+            <div class="ceo-compare-card us">
+              <div class="ceo-compare-head">
+                <span>With Nobogent AI CEO</span>
+                <span>All in</span>
+              </div>
+              <ul class="ceo-line-items">
+                <li><span>Meta ads planning, launch &amp; optimisation</span><span>Included</span></li>
+                <li><span>AI calling — outbound + 24/7 inbound</span><span>Included</span></li>
+                <li><span>WhatsApp automation &amp; broadcasts</span><span>Included</span></li>
+                <li><span>Creation studio — images &amp; reels</span><span>Included</span></li>
+                <li><span>CRM pipeline, recordings &amp; notes</span><span>Included</span></li>
+                <li><span>Meta CAPI attribution &amp; lookalikes</span><span>Included</span></li>
+                <li><span>Daily CEO report &amp; approvals</span><span>Included</span></li>
+              </ul>
+              <div class="ceo-total">
+                <div>
+                  <div class="ceo-total-label">Total, every month (+ GST)</div>
+                  <div class="ceo-total-sub">One bill. One login. Nothing to manage.</div>
+                </div>
+                <div class="ceo-total-num">₹9,999</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="ceo-savings">
+            <p class="ceo-savings-text">
+              That's <b>₹6.96 lakh a year</b> back in the business — before you count the extra
+              bookings from calling leads inside 30 seconds.
+            </p>
+            <p class="ceo-savings-text">
+              Break-even is <b>0.24 deals a month</b>. One extra booking every four months and
+              you're in profit.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= HOW IT STARTS ================= -->
+      <section class="ceo-section">
+        <div class="ceo-wrap">
+          <div class="ceo-head-center">
+            <span class="ceo-kicker blue">Getting started</span>
+            <h2 class="ceo-h2">Live in 48 hours. You do nothing.</h2>
+            <p class="ceo-lede">
+              Our team does the wiring. You keep your phone number, your WhatsApp number, your
+              Meta ad account and your data.
+            </p>
+          </div>
+
+          <div class="ceo-steps">
+            <div class="ceo-step-card">
+              <span class="ceo-step-num">Step 01</span>
+              <h3>A 15-minute call</h3>
+              <p>
+                Tell us your projects, cities and current ad spend. We open the system on your
+                own project so you see your leads, not a demo database.
+              </p>
+            </div>
+            <div class="ceo-step-card">
+              <span class="ceo-step-num">Step 02</span>
+              <h3>We set it up in 48 hours</h3>
+              <p>
+                Meta and WhatsApp connect with one tap — no API tokens to copy. Calling lines,
+                project catalogue, floor plans and follow-up scripts are wired in by our team.
+              </p>
+            </div>
+            <div class="ceo-step-card">
+              <span class="ceo-step-num">Step 03</span>
+              <h3>Your first CEO report</h3>
+              <p>
+                The next morning you get your first brief: what ran overnight, what it cost, and
+                what needs your yes. From then on, every morning.
+              </p>
+            </div>
+          </div>
+
+          <div style="text-align:center;margin-top:34px">
+            <a class="ceo-btn ceo-btn-primary js-open-form" href="#book" data-source="steps_cta">
+              Book my AI CEO demo
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+            </a>
+            <p style="font-size:12px;color:var(--mute);margin-top:12px">
+              Free demo call · no card needed · no lock-in
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= PRICING ================= -->
+      <section class="ceo-section soft" id="pricing">
+        <div class="ceo-wrap">
+          <div class="ceo-head-center">
+            <span class="ceo-kicker violet">Pricing, in rupees</span>
+            <h2 class="ceo-h2">Less than one telecaller's salary.</h2>
+            <p class="ceo-lede">
+              Everything above is included in every plan — ads, calling, WhatsApp, creatives,
+              CRM and the CEO report. Advertising budget is paid directly to Meta, never to us.
+            </p>
+          </div>
+
+          <div class="ceo-plans">
+            <div class="ceo-plan">
+              <div class="ceo-plan-name">7-day trial</div>
+              <div class="ceo-plan-price">₹999 <small>+ GST</small></div>
+              <div class="ceo-plan-eff">Hear it work before you commit</div>
+              <ul>
+                <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg> 1,000 credits</li>
+                <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg> AI calls + WhatsApp on your real leads</li>
+                <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg> Daily CEO report</li>
+                <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg> No commitment</li>
+              </ul>
+              <a class="ceo-btn ceo-btn-ghost js-open-form" href="#book" data-plan="7-day trial (₹999)" data-source="plan_trial">
+                Start the trial
+              </a>
+            </div>
+
+            <div class="ceo-plan featured">
+              <span class="ceo-plan-flag">Most chosen</span>
+              <div class="ceo-plan-name">Growth — monthly</div>
+              <div class="ceo-plan-price">₹9,999 <small>+ GST / month</small></div>
+              <div class="ceo-plan-eff">5,000 credits · cancel any time</div>
+              <ul>
+                <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg> The full AI CEO — every department</li>
+                <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg> Setup done by our team in 48 hours</li>
+                <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg> Meta CAPI attribution included</li>
+                <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg> Month-to-month, no lock-in</li>
+              </ul>
+              <a class="ceo-btn ceo-btn-primary js-open-form" href="#book" data-plan="Growth (₹9,999/mo)" data-source="plan_monthly">
+                Hire your AI CEO
+              </a>
+            </div>
+
+            <div class="ceo-plan">
+              <div class="ceo-plan-name">Growth — annual</div>
+              <div class="ceo-plan-price">₹99,999 <small>+ GST / year</small></div>
+              <div class="ceo-plan-eff">Effective ₹8,333 / month — save ₹20,000</div>
+              <ul>
+                <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg> Everything in monthly</li>
+                <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg> Priority onboarding &amp; support</li>
+                <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg> Season-long campaign planning</li>
+                <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12" /></svg> Best value for multi-project builders</li>
+              </ul>
+              <a class="ceo-btn ceo-btn-ghost js-open-form" href="#book" data-plan="Annual (₹99,999/yr)" data-source="plan_annual">
+                Choose annual
+              </a>
+            </div>
+          </div>
+
+          <p class="ceo-plans-note">
+            Also available: 6-month plan at ₹54,999 + GST · Prices exclude 18% GST ·
+            Compare the full breakdown on <a href="/pricing-india" style="color:var(--blue);font-weight:600">the India pricing page</a>.
+          </p>
+        </div>
+      </section>
+
+      <!-- ================= FAQ ================= -->
+      <section class="ceo-section" id="faq">
+        <div class="ceo-wrap">
+          <div class="ceo-head-center">
+            <span class="ceo-kicker">Straight answers</span>
+            <h2 class="ceo-h2">The questions owners actually ask</h2>
+          </div>
+
+          <div class="ceo-faq">
+            <details open>
+              <summary>Is this really an “AI CEO”, or just another chatbot?</summary>
+              <p>
+                It's a system that does the work, not a chat window you have to feed. It plans and
+                runs your Meta campaigns, produces the creatives, dials every new lead, runs the
+                WhatsApp follow-ups, keeps the CRM current and sends you one plain-language report
+                every morning. You can also just tell it what you want in your own words — and it
+                comes back with what it did.
+              </p>
+            </details>
+
+            <details>
+              <summary>Will the AI calling sound robotic? Which languages does it speak?</summary>
+              <p>
+                It speaks nine Indian languages — Hinglish by default, plus Hindi, Punjabi, Tamil,
+                Telugu, Kannada, Marathi, Gujarati and Bengali — in a natural conversational voice,
+                not the press-1-for-sales IVR your buyers hang up on. Every call is recorded and
+                transcribed, and the lead comes back tagged hot or warm with written notes. The
+                fastest way to judge it is to listen to the recording on this page.
+              </p>
+            </details>
+
+            <details>
+              <summary>Do I need to change my phone number, WhatsApp or Meta ad account?</summary>
+              <p>
+                No. Nobogent connects to your existing Meta ad account, your business phone lines
+                and your WhatsApp Business number — through Meta and WhatsApp's own signup screens,
+                so nobody has to copy API tokens. You keep your number, your ad history and your
+                data.
+              </p>
+            </details>
+
+            <details>
+              <summary>What if I already work with an agency?</summary>
+              <p>
+                Most of our customers keep their agency for brand work and hand performance to
+                the AI CEO — because the difference isn't the advert, it's what happens in the 30
+                seconds after a lead fills the form. Keep the agency if it's working; at the very
+                least you'll save the telecalling, editing and tool bills.
+              </p>
+            </details>
+
+            <details>
+              <summary>Who pays for the ad spend?</summary>
+              <p>
+                You do, directly to Meta, from your own ad account — we never mark up your media
+                budget. The ₹9,999/month covers the system: strategy, execution, calling, WhatsApp,
+                creatives, CRM, and reporting.
+              </p>
+            </details>
+
+            <details>
+              <summary>My leads are in Excel or an old CRM. Can we bring them?</summary>
+              <p>
+                Yes. Import your existing database — Excel, CSV or a previous CRM export — and the
+                system deduplicates the list, messages the old enquiries and re-opens the cold
+                ones. Most owners find bookings sitting in a database nobody has phoned in a year.
+              </p>
+            </details>
+
+            <details>
+              <summary>How fast can we go live?</summary>
+              <p>
+                48 hours for a standard single-project setup once we have access to your Meta
+                account, your WhatsApp number and your project material. Multi-project builders
+                usually take 3–5 days because of the catalogue and creative volume.
+              </p>
+            </details>
+
+            <details>
+              <summary>Is my data safe? Who owns it?</summary>
+              <p>
+                Your leads, recordings and creative assets stay yours. We hold them against your
+                account, restrict access to your team plus your own Nobogent workspace, and follow
+                Indian data-protection requirements. You can export and leave whenever you want.
+              </p>
+            </details>
+
+            <details>
+              <summary>What does it cost, and is there a lock-in?</summary>
+              <p>
+                ₹9,999/month + GST (5,000 credits), a 6-month plan at ₹54,999 + GST, or
+                ₹99,999 + GST for the year. There's also a 7-day trial at ₹999 + GST if you want to
+                hear it on your own leads first. No lock-in on the monthly plan.
+              </p>
+            </details>
+
+            <details>
+              <summary>My team isn't tech-savvy. Will they be able to run this?</summary>
+              <p>
+                They don't have to run it — that's the point. The work happens on its own and
+                arrives as one morning message plus a short approvals list. Everything else your
+                team needs (leads, recordings, notes, follow-ups) works on WhatsApp and a simple
+                pipeline screen that takes about ten minutes to learn.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <!-- ================= FINAL CTA ================= -->
+      <section class="ceo-final">
+        <div class="ceo-wrap">
+          <h2>Your next buyer is online right now.</h2>
+          <p>
+            The only question is who calls them first. Book a demo and see the AI CEO working on
+            your own project — not on a sample database.
+          </p>
+          <div class="ceo-final-actions">
+            <a class="ceo-btn ceo-btn-light js-open-form" href="#book" data-source="final_cta">
+              Hire your AI CEO
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>
+            </a>
+            <a class="ceo-btn ceo-btn-ghost" href="/pricing-india" style="background:transparent;color:#fff;border-color:rgba(255,255,255,0.24)">
+              See the full India pricing
+            </a>
+          </div>
+          <p class="ceo-final-micro">
+            Free demo call · 7-day trial at ₹999 + GST · no lock-in · ₹9,999/mo + GST
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="ceo-footer">
+      <div class="ceo-wrap">
+        <div class="ceo-footer-grid">
+          <div>
+            <img src="/ai-ceo-landing/nobogent-lockup.webp" alt="Nobogent" width="136" height="112" style="height:52px;width:auto;display:block" />
+            <p>
+              The AI CEO for Indian real estate. Ads, AI calling, WhatsApp follow-up, creatives,
+              CRM and a daily report to the owner — one system, one bill.
+            </p>
+          </div>
+          <div class="ceo-footer-links">
+            <a href="/">Home</a>
+            <a href="/pricing-india">Pricing (India)</a>
+            <a href="/partner-agreement">Partner programme</a>
+            <a href="/privacy-policy">Privacy Policy</a>
+            <a href="/terms-of-service">Terms of Service</a>
+            <a href={`mailto:${SUPPORT_EMAIL}`}>{SUPPORT_EMAIL}</a>
+          </div>
+        </div>
+        <div class="ceo-footer-bottom">
+          <p>© {new Date().getFullYear()} Nobogent AI Solutions LLP. All rights reserved.</p>
+          <p>Prices in INR, exclusive of 18% GST. Advertising spend is billed by Meta directly.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Mobile sticky CTA -->
+    <div class="ceo-sticky" id="ceoSticky">
+      <div class="ceo-sticky-text">
+        <b>₹9,999/mo + GST</b>
+        Was ₹68,000 across 7 vendors
+      </div>
+      <a class="ceo-btn ceo-btn-primary js-open-form" href="#book" data-source="sticky_bar">
+        Book demo
+      </a>
+    </div>
+
+    <script is:inline>
+      (function () {
+        'use strict';
+
+        // ---------------------------------------------------------------
+        // State
+        // ---------------------------------------------------------------
+        var answers = {
+          business_type: '',
+          marketing_spend: '',
+          name: '',
+          phone: '',
+          email: '',
+          city: '',
+        };
+        var selectedPlan = 'Growth (₹9,999/mo)';
+        var leadSource = 'AI CEO Meta Ad';
+
+        var params = new URLSearchParams(window.location.search);
+        var attr = {
+          utm_source: params.get('utm_source') || '',
+          utm_medium: params.get('utm_medium') || '',
+          utm_campaign: params.get('utm_campaign') || '',
+          fbclid: params.get('fbclid') || '',
+        };
+
+        // ---------------------------------------------------------------
+        // Chip selection
+        // ---------------------------------------------------------------
+        document.querySelectorAll('.ceo-chips').forEach(function (group) {
+          var key = group.getAttribute('data-group');
+          group.querySelectorAll('.ceo-chip').forEach(function (chip) {
+            chip.addEventListener('click', function () {
+              group.querySelectorAll('.ceo-chip').forEach(function (c) {
+                c.setAttribute('aria-pressed', 'false');
+              });
+              chip.setAttribute('aria-pressed', 'true');
+              answers[key] = chip.getAttribute('data-val');
+              var err = document.getElementById('ceoErr1');
+              if (err) err.classList.remove('show');
+            });
+          });
+        });
+
+        // ---------------------------------------------------------------
+        // Steps
+        // ---------------------------------------------------------------
+        var step1 = document.getElementById('ceoStep1');
+        var step2 = document.getElementById('ceoStep2');
+        var success = document.getElementById('ceoSuccess');
+        var fill = document.getElementById('ceoProgressFill');
+        var label = document.getElementById('ceoProgressLabel');
+
+        function goStep(n) {
+          step1.hidden = n !== 1;
+          step2.hidden = n !== 2;
+          success.hidden = n !== 3;
+          fill.style.width = n === 1 ? '50%' : '100%';
+          label.textContent = n === 1 ? 'Step 1 of 2' : 'Step 2 of 2';
+          var card = document.getElementById('form-card');
+          if (card && n === 2) {
+            var rect = card.getBoundingClientRect();
+            if (rect.top < 0 || rect.bottom > window.innerHeight) {
+              card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            }
+          }
+        }
+
+        document.getElementById('ceoNext1').addEventListener('click', function () {
+          var err = document.getElementById('ceoErr1');
+          if (!answers.business_type || !answers.marketing_spend) {
+            err.classList.add('show');
+            return;
+          }
+          err.classList.remove('show');
+          goStep(2);
+          var nameEl = document.getElementById('ceoName');
+          if (nameEl) setTimeout(function () { nameEl.focus({ preventScroll: true }); }, 260);
+        });
+
+        document.getElementById('ceoBack2').addEventListener('click', function () {
+          goStep(1);
+        });
+
+        // ---------------------------------------------------------------
+        // Submit
+        // ---------------------------------------------------------------
+        var submitBtn = document.getElementById('ceoSubmit');
+        var submitting = false;
+
+        function track(eventName, payload) {
+          try {
+            if (typeof window.fbq === 'function') {
+              window.fbq('track', eventName, payload);
+            }
+          } catch (e) {
+            /* pixel blocked — never block the lead */
+          }
+        }
+
+        submitBtn.addEventListener('click', function () {
+          if (submitting) return;
+
+          var nameEl = document.getElementById('ceoName');
+          var phoneEl = document.getElementById('ceoPhone');
+          var emailEl = document.getElementById('ceoEmail');
+          var cityEl = document.getElementById('ceoCity');
+          var err = document.getElementById('ceoErr2');
+
+          var name = (nameEl.value || '').trim();
+          var phone = (phoneEl.value || '').trim();
+          var digits = phone.replace(/\D/g, '');
+          var email = (emailEl.value || '').trim();
+
+          nameEl.classList.remove('error');
+          phoneEl.classList.remove('error');
+          emailEl.classList.remove('error');
+
+          var ok = true;
+          if (name.length < 2) {
+            nameEl.classList.add('error');
+            ok = false;
+          }
+          if (digits.length < 10) {
+            phoneEl.classList.add('error');
+            ok = false;
+          }
+          if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+            emailEl.classList.add('error');
+            ok = false;
+          }
+          if (!ok) {
+            err.textContent = 'Please enter your name and a valid 10-digit mobile number.';
+            err.classList.add('show');
+            return;
+          }
+          err.classList.remove('show');
+
+          answers.name = name;
+          answers.phone = phone;
+          answers.email = email;
+          answers.city = (cityEl.value || '').trim();
+
+          submitting = true;
+          submitBtn.disabled = true;
+          var originalLabel = submitBtn.innerHTML;
+          submitBtn.textContent = 'Booking your demo…';
+
+          var payload = {
+            name: answers.name,
+            phone: answers.phone,
+            email: answers.email,
+            city: answers.city,
+            business_type: answers.business_type,
+            marketing_spend: answers.marketing_spend,
+            leads_per_month: '',
+            responsible_role: 'Owner / decision maker (landing page)',
+            primary_goals: 'AI CEO demo — ads, AI calling, WhatsApp follow-up, CRM',
+            current_crm: '',
+            plan: selectedPlan,
+            source: leadSource,
+            source_page: '/ai-ceo-for-real-estate',
+            ad_name: 'ai-ceo-meta-ad',
+            landing_page: window.location.href,
+            utm_source: attr.utm_source,
+            utm_medium: attr.utm_medium,
+            utm_campaign: attr.utm_campaign,
+            fbclid: attr.fbclid,
+            ad_account_id: '1532845147843203',
+            pixel_id: '1684055349552829',
+          };
+
+          fetch('/api/qualification-lead', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload),
+          })
+            .then(function (res) {
+              if (!res.ok) {
+                return res
+                  .json()
+                  .catch(function () {
+                    return {};
+                  })
+                  .then(function (data) {
+                    throw new Error(data.error || 'Server error ' + res.status);
+                  });
+              }
+              return res.json();
+            })
+            .then(function () {
+              track('Lead', {
+                content_name: 'AI CEO for Real Estate — landing page',
+                content_category: 'Real Estate AI CEO',
+                value: 9999.0,
+                currency: 'INR',
+              });
+              var title = document.getElementById('ceoSuccessTitle');
+              var phoneOut = document.getElementById('ceoSuccessPhone');
+              var first = answers.name.split(' ')[0];
+              if (title) title.textContent = "You're in, " + first + '.';
+              if (phoneOut) phoneOut.textContent = answers.phone;
+              goStep(3);
+              var card = document.getElementById('form-card');
+              if (card) card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            })
+            .catch(function (error) {
+              submitting = false;
+              submitBtn.disabled = false;
+              submitBtn.innerHTML = originalLabel;
+              err.textContent =
+                'Something went wrong. Please try again, or write to support@nobogent.com.';
+              err.classList.add('show');
+              if (window.console) console.error('[AI CEO lead]', error);
+            });
+        });
+
+        // ---------------------------------------------------------------
+        // CTA bindings: scroll to the form (and remember the plan)
+        // ---------------------------------------------------------------
+        document.querySelectorAll('.js-open-form').forEach(function (el) {
+          el.addEventListener('click', function (e) {
+            var plan = el.getAttribute('data-plan');
+            if (plan) selectedPlan = plan;
+            var source = el.getAttribute('data-source');
+            if (source && source !== 'header_cta') leadSource = 'AI CEO Meta Ad (' + source + ')';
+            var card = document.getElementById('form-card');
+            if (card) {
+              e.preventDefault();
+              card.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              if (!step2.hidden) return;
+              if (!step1.hidden) {
+                var firstChip = step1.querySelector('.ceo-chip');
+                if (firstChip && !answers.business_type) {
+                  setTimeout(function () { firstChip.focus({ preventScroll: true }); }, 420);
+                }
+              }
+            }
+          });
+        });
+
+        // ---------------------------------------------------------------
+        // Mobile sticky bar: appears once the hero form is out of view
+        // ---------------------------------------------------------------
+        var sticky = document.getElementById('ceoSticky');
+        var formCard = document.getElementById('form-card');
+        if (sticky && formCard && 'IntersectionObserver' in window) {
+          var io = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                sticky.classList.toggle('show', !entry.isIntersecting);
+              });
+            },
+            { rootMargin: '-80px 0px -40% 0px', threshold: 0 }
+          );
+          io.observe(formCard);
+        }
+
+        // ---------------------------------------------------------------
+        // Audio: fire a pixel event when someone actually listens
+        // ---------------------------------------------------------------
+        var audio = document.querySelector('.ceo-listen audio');
+        if (audio) {
+          audio.addEventListener(
+            'play',
+            function () {
+              track('ViewContent', { content_name: 'AI call sample played' });
+            },
+            { once: true }
+          );
+        }
+      })();
+    </script>
+  </body>
+</html>
